@@ -1,0 +1,18 @@
+To: Atlas Capital Markets - Settlements desk
+From: Settlements Operations
+Subject: [ACTION] 3 failing trade(s) - please confirm status / ETA - 15-Dec-2026
+
+Hi team,
+
+The trades below have passed their intended settlement date and remain unsettled.
+Please confirm your instruction status, the reason for the fail and an expected settlement date.
+
+Our ref        Side  ISIN                Quantity  Ccy             Amount  ISD         Age  Reason
+FO-2026000041  SELL  NL0010273215           3,350  EUR       2,313,832.87  2026-12-02    9  DQUA QTY_MISMATCH
+FO-2026000157  BUY   GB0005405286           9,700  GBP          84,410.84  2026-12-07    6  CMIS MISSING_AT_CUSTODIAN
+FO-2026000345  SELL  GB0005405286          43,200  GBP         383,389.65  2026-12-14    1  MONY Counterparty lacks cash
+
+Trades in EU markets accrue CSDR cash penalties daily - your prompt reply is appreciated.
+
+Kind regards,
+Settlements Operations

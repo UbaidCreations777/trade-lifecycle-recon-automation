@@ -1,0 +1,12 @@
+To: Securities Lending / Inventory
+From: Settlements Operations
+Subject: [INTERNAL] 1 fail(s) caused on our side - fix before cut-off - 15-Dec-2026
+
+Hi,
+
+These fails are caused by an issue on our side. Proposed fix per trade:
+
+- FO-2026000218 | Harbor Point Bank | BP PLC | USD 183,628 | age 4bd | We lack securities to deliver -> Borrow / recall stock via securities lending; consider partial settlement
+
+Thanks,
+Settlements Operations

@@ -1,0 +1,12 @@
+To: Treasury / Funding
+From: Settlements Operations
+Subject: [INTERNAL] 1 fail(s) caused on our side - fix before cut-off - 15-Dec-2026
+
+Hi,
+
+These fails are caused by an issue on our side. Proposed fix per trade:
+
+- FO-2026000141 | Meridian Prime Brokerage | TOTALENERGIES SE | USD 145,974 | age 6bd | Insufficient cash on our side -> Fund the account with Treasury; check cash forecast vs cut-off | CSDR est. USD 87.58 to PAY
+
+Thanks,
+Settlements Operations

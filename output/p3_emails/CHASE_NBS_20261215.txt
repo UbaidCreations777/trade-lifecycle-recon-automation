@@ -1,0 +1,18 @@
+To: Northbridge Securities - Settlements desk
+From: Settlements Operations
+Subject: [ACTION] 3 failing trade(s) - please confirm status / ETA - 15-Dec-2026
+
+Hi team,
+
+The trades below have passed their intended settlement date and remain unsettled.
+Please confirm your instruction status, the reason for the fail and an expected settlement date.
+
+Our ref        Side  ISIN                Quantity  Ccy             Amount  ISD         Age  Reason
+FO-2026000023  BUY   DE000BU2ZZ17       4,250,000  EUR       4,206,565.00  2026-12-02    9  LACK Counterparty lacks securities
+FO-2026000285  BUY   US91282CZZ18       3,750,000  USD       3,704,996.25  2026-12-09    4  CMIS MISSING_AT_CUSTODIAN
+FO-2026000352  BUY   FR0000120271           2,600  EUR         145,414.23  2026-12-14    1  CMIS MISSING_AT_CUSTODIAN
+
+Trades in EU markets accrue CSDR cash penalties daily - your prompt reply is appreciated.
+
+Kind regards,
+Settlements Operations

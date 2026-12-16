@@ -1,0 +1,287 @@
+{
+  "as_of": "2026-12-15",
+  "statements": 44,
+  "integrity_pass": 44,
+  "entries": 393,
+  "ledger_items": 435,
+  "matched": 391,
+  "netted": 3,
+  "open_cash_breaks": 6,
+  "explained_by_fails": 39,
+  "proof": [
+    {
+      "ccy": "EUR",
+      "bank_closing": 165734140.57,
+      "ledger_closing": 155856773.0,
+      "difference": 9877367.57,
+      "unexplained": 0.0,
+      "check": "PASS",
+      "open_breaks": 3
+    },
+    {
+      "ccy": "GBP",
+      "bank_closing": 57433147.08,
+      "ledger_closing": 58170480.19,
+      "difference": -737333.11,
+      "unexplained": 0.0,
+      "check": "PASS",
+      "open_breaks": 0
+    },
+    {
+      "ccy": "INR",
+      "bank_closing": 3972714565.19,
+      "ledger_closing": 3939658499.6,
+      "difference": 33056065.59,
+      "unexplained": 0.0,
+      "check": "PASS",
+      "open_breaks": 0
+    },
+    {
+      "ccy": "USD",
+      "bank_closing": 209701821.31,
+      "ledger_closing": 210310439.05,
+      "difference": -608617.74,
+      "unexplained": 0.0,
+      "check": "PASS",
+      "open_breaks": 3
+    }
+  ],
+  "positions": [
+    {
+      "isin": "US0378331005",
+      "security": "APPLE INC",
+      "contractual_settled_position": 169600,
+      "custodian_position": 163800.0,
+      "difference": -5800.0,
+      "residual_break": 0.0,
+      "residual_value_usd": 0.0,
+      "status": "EXPLAINED_TIMING",
+      "commentary": "Fully explained by 1 failed trade(s): FO-2026000443 (DMON)"
+    },
+    {
+      "isin": "US5949181045",
+      "security": "MICROSOFT CORP",
+      "contractual_settled_position": 156000,
+      "custodian_position": 158500.0,
+      "difference": 2500.0,
+      "residual_break": 0.0,
+      "residual_value_usd": 0.0,
+      "status": "EXPLAINED_TIMING",
+      "commentary": "Fully explained by 1 failed trade(s): FO-2026000370 (DQUA)"
+    },
+    {
+      "isin": "US0231351067",
+      "security": "AMAZON.COM INC",
+      "contractual_settled_position": 137400,
+      "custodian_position": 135700.0,
+      "difference": -1700.0,
+      "residual_break": 0.0,
+      "residual_value_usd": 0.0,
+      "status": "EXPLAINED_TIMING",
+      "commentary": "Fully explained by 2 failed trade(s): FO-2026000253, FO-2026000446 (CMIS)"
+    },
+    {
+      "isin": "US67066G1040",
+      "security": "NVIDIA CORP",
+      "contractual_settled_position": 88400,
+      "custodian_position": 88400.0,
+      "difference": 0.0,
+      "residual_break": 0.0,
+      "residual_value_usd": 0.0,
+      "status": "MATCHED",
+      "commentary": ""
+    },
+    {
+      "isin": "GB0005405286",
+      "security": "HSBC HOLDINGS PLC",
+      "contractual_settled_position": 1130500,
+      "custodian_position": 1182500.0,
+      "difference": 52000.0,
+      "residual_break": 0.0,
+      "residual_value_usd": 0.0,
+      "status": "EXPLAINED_TIMING",
+      "commentary": "Fully explained by 11 failed trade(s): FO-2026000024, FO-2026000111, FO-2026000157, FO-2026000263, FO-2026000294, FO-2026000297, FO-2026000315, FO-2026000345, FO-2026000378, FO-2026000392, FO-2026000404 (CMIS, DMON, MONY, SAFE)"
+    },
+    {
+      "isin": "GB0007980591",
+      "security": "BP PLC",
+      "contractual_settled_position": 880800,
+      "custodian_position": 947800.0,
+      "difference": 67000.0,
+      "residual_break": 0.0,
+      "residual_value_usd": 0.0,
+      "status": "EXPLAINED_TIMING",
+      "commentary": "Fully explained by 6 failed trade(s): FO-2026000083, FO-2026000110, FO-2026000218, FO-2026000226, FO-2026000231, FO-2026000389 (CMIS, LACK, MONY, SAFE)"
+    },
+    {
+      "isin": "DE0007164600",
+      "security": "SAP SE",
+      "contractual_settled_position": 68150,
+      "custodian_position": 63350.0,
+      "difference": -4800.0,
+      "residual_break": 0.0,
+      "residual_value_usd": 0.0,
+      "status": "EXPLAINED_TIMING",
+      "commentary": "Fully explained by 3 failed trade(s): FO-2026000179, FO-2026000258, FO-2026000331 (CMIS)"
+    },
+    {
+      "isin": "FR0000120271",
+      "security": "TOTALENERGIES SE",
+      "contractual_settled_position": 70850,
+      "custodian_position": 60000.0,
+      "difference": -10850.0,
+      "residual_break": 0.0,
+      "residual_value_usd": 0.0,
+      "status": "EXPLAINED_TIMING",
+      "commentary": "Fully explained by 4 failed trade(s): FO-2026000141, FO-2026000343, FO-2026000347, FO-2026000352 (CMIS, DQUA, MONY)"
+    },
+    {
+      "isin": "NL0010273215",
+      "security": "ASML HOLDING NV",
+      "contractual_settled_position": 50600,
+      "custodian_position": 53800.0,
+      "difference": 3200.0,
+      "residual_break": -150.0,
+      "residual_value_usd": 110160.0,
+      "status": "BREAK",
+      "commentary": "Unexplained difference after allowing for failed trades - raise with custodian (MT535 vs books); 1 failed trade(s) also open"
+    },
+    {
+      "isin": "INE002A01018",
+      "security": "RELIANCE INDUSTRIES LTD",
+      "contractual_settled_position": 68550,
+      "custodian_position": 61525.0,
+      "difference": -7025.0,
+      "residual_break": 0.0,
+      "residual_value_usd": 0.0,
+      "status": "EXPLAINED_TIMING",
+      "commentary": "Fully explained by 2 failed trade(s): FO-2026000220, FO-2026000425 (CMIS, SAFE)"
+    },
+    {
+      "isin": "INE467B01029",
+      "security": "TATA CONSULTANCY SERVICES",
+      "contractual_settled_position": 58000,
+      "custodian_position": 104250.0,
+      "difference": 46250.0,
+      "residual_break": 52125.0,
+      "residual_value_usd": 2521807.5,
+      "status": "BREAK",
+      "commentary": "Custodian holds 2x our expected position - pattern of an unbooked corporate action (bonus issue / split). Check CA notices and book the event; 2 failed trade(s) also open"
+    },
+    {
+      "isin": "US91282CZZ18",
+      "security": "UST 4.25% 15NOV2034 (SIM)",
+      "contractual_settled_position": 57750000,
+      "custodian_position": 59000000.0,
+      "difference": 1250000.0,
+      "residual_break": 0.0,
+      "residual_value_usd": 0.0,
+      "status": "EXPLAINED_TIMING",
+      "commentary": "Fully explained by 2 failed trade(s): FO-2026000080, FO-2026000285 (CMIS)"
+    },
+    {
+      "isin": "DE000BU2ZZ17",
+      "security": "BUND 2.60% 15AUG2034 (SIM)",
+      "contractual_settled_position": 83000000,
+      "custodian_position": 74250000.0,
+      "difference": -8750000.0,
+      "residual_break": 0.0,
+      "residual_value_usd": 0.0,
+      "status": "EXPLAINED_TIMING",
+      "commentary": "Fully explained by 3 failed trade(s): FO-2026000023, FO-2026000250, FO-2026000274 (CMIS, DQUA, LACK)"
+    },
+    {
+      "isin": "XS2999912343",
+      "security": "NORTHWIND CAP 5.00% 2031 (SIM)",
+      "contractual_settled_position": 82250000,
+      "custodian_position": 80500000.0,
+      "difference": -1750000.0,
+      "residual_break": 0.0,
+      "residual_value_usd": 0.0,
+      "status": "EXPLAINED_TIMING",
+      "commentary": "Fully explained by 1 failed trade(s): FO-2026000324 (DMON)"
+    }
+  ],
+  "cash_breaks": [
+    {
+      "ccy": "EUR",
+      "status": "BREAK_AMOUNT",
+      "refs": "FO-2026000084",
+      "stmt_amount": -2224521.08,
+      "ledger_amount": -2223829.26,
+      "difference": -691.82,
+      "usd_value": 747.17,
+      "commentary": "Settled cash differs from booked net amount - check broker commission/fees against the confirmation; amend booking or claim from broker"
+    },
+    {
+      "ccy": "EUR",
+      "status": "BREAK_AMOUNT",
+      "refs": "FO-2026000262",
+      "stmt_amount": -2036944.74,
+      "ledger_amount": -2036309.15,
+      "difference": -635.59,
+      "usd_value": 686.44,
+      "commentary": "Settled cash differs from booked net amount - check broker commission/fees against the confirmation; amend booking or claim from broker"
+    },
+    {
+      "ccy": "USD",
+      "status": "BREAK_AMOUNT",
+      "refs": "FO-2026000288",
+      "stmt_amount": 1907382.05,
+      "ledger_amount": 1907979.73,
+      "difference": -597.68,
+      "usd_value": 597.68,
+      "commentary": "Settled cash differs from booked net amount - check broker commission/fees against the confirmation; amend booking or claim from broker"
+    },
+    {
+      "ccy": "USD",
+      "status": "BREAK_AMOUNT",
+      "refs": "FO-2026000291",
+      "stmt_amount": 858854.75,
+      "ledger_amount": 859137.62,
+      "difference": -282.87,
+      "usd_value": 282.87,
+      "commentary": "Settled cash differs from booked net amount - check broker commission/fees against the confirmation; amend booking or claim from broker"
+    },
+    {
+      "ccy": "EUR",
+      "status": "EXPLAINED_WHT",
+      "refs": "DIV-FR0000120271",
+      "stmt_amount": 42067.5,
+      "ledger_amount": 56090.0,
+      "difference": -14022.5,
+      "usd_value": 15144.3,
+      "commentary": "Received 75.00% of gross - withholding tax at FR 25% rate. Book WHT and assess reclaim eligibility."
+    },
+    {
+      "ccy": "USD",
+      "status": "EXPLAINED_WHT",
+      "refs": "DIV-US0378331005",
+      "stmt_amount": 24089.0,
+      "ledger_amount": 28340.0,
+      "difference": -4251.0,
+      "usd_value": 4251.0,
+      "commentary": "Received 85.00% of gross - withholding tax at US 15% treaty rate. Book WHT and assess reclaim eligibility."
+    },
+    {
+      "ccy": "EUR",
+      "status": "BREAK_UNBOOKED_BANK_ITEM",
+      "refs": "NONREF",
+      "stmt_amount": 5000.0,
+      "ledger_amount": 0.0,
+      "difference": 5000.0,
+      "usd_value": 5400.0,
+      "commentary": "Unidentified receipt - investigate remitter, park in suspense, return if unclaimed"
+    },
+    {
+      "ccy": "USD",
+      "status": "BREAK_UNBOOKED_BANK_ITEM",
+      "refs": "NONREF",
+      "stmt_amount": -35.0,
+      "ledger_amount": 0.0,
+      "difference": -35.0,
+      "usd_value": 35.0,
+      "commentary": "Bank charge not booked internally - book the expense / raise accrual"
+    }
+  ]
+}

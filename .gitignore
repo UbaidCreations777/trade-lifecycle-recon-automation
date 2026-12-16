@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+~$*.xlsx
+
+# personal interview prep - kept local, not published
+INTERVIEW_GUIDE.md

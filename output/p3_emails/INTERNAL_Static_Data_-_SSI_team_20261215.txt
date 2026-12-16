@@ -1,0 +1,23 @@
+To: Static Data / SSI team
+From: Settlements Operations
+Subject: [INTERNAL] 12 fail(s) caused on our side - fix before cut-off - 15-Dec-2026
+
+Hi,
+
+These fails are caused by an issue on our side. Proposed fix per trade:
+
+- FO-2026000024 | Silverline Clearing | HSBC HOLDINGS PLC | USD 458,998 | age 9bd | SSI STALE for SLC/UK -> Obtain & verify SSI (call-back), update static, re-release instruction
+- FO-2026000110 | Silverline Clearing | BP PLC | USD 100,602 | age 7bd | SSI STALE for SLC/UK -> Obtain & verify SSI (call-back), update static, re-release instruction
+- FO-2026000111 | Silverline Clearing | HSBC HOLDINGS PLC | USD 90,210 | age 7bd | SSI STALE for SLC/UK -> Obtain & verify SSI (call-back), update static, re-release instruction
+- FO-2026000220 | Harbor Point Bank | RELIANCE INDUSTRIES LTD | USD 41,604 | age 5bd | SSI MISSING for HPB/IN -> Obtain & verify SSI (call-back), update static, re-release instruction
+- FO-2026000226 | Silverline Clearing | BP PLC | USD 171,569 | age 4bd | SSI STALE for SLC/UK -> Obtain & verify SSI (call-back), update static, re-release instruction
+- FO-2026000263 | Silverline Clearing | HSBC HOLDINGS PLC | USD 309,311 | age 3bd | SSI STALE for SLC/UK -> Obtain & verify SSI (call-back), update static, re-release instruction
+- FO-2026000294 | Silverline Clearing | HSBC HOLDINGS PLC | USD 328,026 | age 2bd | SSI STALE for SLC/UK -> Obtain & verify SSI (call-back), update static, re-release instruction
+- FO-2026000297 | Silverline Clearing | HSBC HOLDINGS PLC | USD 320,142 | age 2bd | SSI STALE for SLC/UK -> Obtain & verify SSI (call-back), update static, re-release instruction
+- FO-2026000344 | Harbor Point Bank | TATA CONSULTANCY SERVICES | USD 51,017 | age 2bd | SSI MISSING for HPB/IN -> Obtain & verify SSI (call-back), update static, re-release instruction
+- FO-2026000404 | Silverline Clearing | HSBC HOLDINGS PLC | USD 464,671 | age 0bd | SSI STALE for SLC/UK -> Obtain & verify SSI (call-back), update static, re-release instruction
+- FO-2026000378 | Silverline Clearing | HSBC HOLDINGS PLC | USD 383,999 | age 0bd | SSI STALE for SLC/UK -> Obtain & verify SSI (call-back), update static, re-release instruction
+- FO-2026000389 | Silverline Clearing | BP PLC | USD 126,620 | age 0bd | SSI STALE for SLC/UK -> Obtain & verify SSI (call-back), update static, re-release instruction
+
+Thanks,
+Settlements Operations

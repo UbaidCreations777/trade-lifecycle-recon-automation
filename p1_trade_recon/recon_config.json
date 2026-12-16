@@ -1,0 +1,54 @@
+{
+  "_comment": "Each source is mapped onto one canonical trade layout. Adding a new source (e.g. a CTM/DTCC affirmation file) is a config change, not a code change.",
+  "sources": {
+    "FO": {
+      "file": "fo_trades.csv",
+      "label": "Front Office blotter",
+      "columns": {"ref": "TradeID", "trade_date": "TradeDate", "settle_date": "SettleDate", "side": "Side",
+                  "isin": "ISIN", "qty": "Quantity", "price": "Price", "ccy": "Currency",
+                  "cpty": "Counterparty", "net_amount": "NetAmount"},
+      "date_format": "%Y-%m-%d",
+      "side_map": {"BUY": "BUY", "SELL": "SELL"},
+      "cpty_is": "name"
+    },
+    "BO": {
+      "file": "bo_trades.csv",
+      "label": "Back Office settlement system",
+      "columns": {"ref": "TRADE_REF", "trade_date": "TRD_DT", "settle_date": "STL_DT", "side": "B_S",
+                  "isin": "ISIN", "qty": "QTY", "price": "PRICE", "ccy": "CCY",
+                  "cpty": "CPTY_CODE", "net_amount": "NET_AMT"},
+      "date_format": "%d/%m/%Y",
+      "side_map": {"B": "BUY", "S": "SELL"},
+      "cpty_is": "code"
+    },
+    "CUST": {
+      "file": "custodian_confirms.csv",
+      "label": "Broker / custodian confirmations",
+      "columns": {"ref": "ClientRef", "ext_ref": "BrokerRef", "trade_date": "TradeDate",
+                  "settle_date": "SettlementDate", "side": "ClientDirection", "isin": "SecurityId",
+                  "qty": "Quantity", "price": "ExecPrice", "ccy": "Currency", "cpty": "Broker",
+                  "net_amount": "NetSettlementAmount"},
+      "date_format": "%Y-%m-%d",
+      "side_map": {"BUY": "BUY", "SELL": "SELL"},
+      "cpty_is": "name"
+    }
+  },
+  "legs": [
+    {"name": "FO_BO", "left": "FO", "right": "BO", "composite_fallback": false,
+     "missing_right": "MISSING_IN_BO", "missing_left": "MISSING_IN_FO"},
+    {"name": "FO_CUST", "left": "FO", "right": "CUST", "composite_fallback": true,
+     "missing_right": "MISSING_AT_CUSTODIAN", "missing_left": "UNMATCHED_AT_CUSTODIAN"}
+  ],
+  "composite_key": ["isin", "trade_date", "side", "qty"],
+  "compare_order": [
+    ["side", "SIDE_MISMATCH", "exact"],
+    ["isin", "ISIN_MISMATCH", "exact"],
+    ["qty", "QTY_MISMATCH", "exact"],
+    ["price", "PRICE_MISMATCH", "price"],
+    ["settle_date", "SETTLE_DATE_MISMATCH", "exact"],
+    ["trade_date", "TRADE_DATE_MISMATCH", "exact"],
+    ["cpty", "CPTY_MISMATCH", "exact"],
+    ["ccy", "CCY_MISMATCH", "exact"],
+    ["net_amount", "AMOUNT_MISMATCH", "amount"]
+  ]
+}

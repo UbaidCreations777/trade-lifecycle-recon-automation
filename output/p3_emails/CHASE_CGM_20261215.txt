@@ -1,0 +1,16 @@
+To: Crescent Global Markets - Settlements desk
+From: Settlements Operations
+Subject: [ACTION] 1 failing trade(s) - please confirm status / ETA - 15-Dec-2026
+
+Hi team,
+
+The trades below have passed their intended settlement date and remain unsettled.
+Please confirm your instruction status, the reason for the fail and an expected settlement date.
+
+Our ref        Side  ISIN                Quantity  Ccy             Amount  ISD         Age  Reason
+FO-2026000231  SELL  GB0007980591          23,900  GBP          97,654.35  2026-12-09    4  MONY Counterparty lacks cash
+
+Trades in EU markets accrue CSDR cash penalties daily - your prompt reply is appreciated.
+
+Kind regards,
+Settlements Operations

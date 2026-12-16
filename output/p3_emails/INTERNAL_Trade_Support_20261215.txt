@@ -1,0 +1,24 @@
+To: Trade Support
+From: Settlements Operations
+Subject: [INTERNAL] 13 fail(s) caused on our side - fix before cut-off - 15-Dec-2026
+
+Hi,
+
+These fails are caused by an issue on our side. Proposed fix per trade:
+
+- FO-2026000080 | Northbridge Securities | UST 4.25% 15NOV2034 (SIM) | USD 4,938,220 | age 9bd | MISSING_IN_BO -> Fix booking (MISSING_IN_BO) and re-instruct before today's cut-off
+- FO-2026000083 | Meridian Prime Brokerage | BP PLC | USD 242,715 | age 8bd | MISSING_IN_BO -> Fix booking (MISSING_IN_BO) and re-instruct before today's cut-off
+- FO-2026000250 | Atlas Capital Markets | BUND 2.60% 15AUG2034 (SIM) | USD 2,958,432 | age 4bd | CPTY_MISMATCH -> Fix booking (CPTY_MISMATCH) and re-instruct before today's cut-off | CSDR est. USD 118.34 to PAY
+- FO-2026000253 | Atlas Capital Markets | AMAZON.COM INC | USD 917,356 | age 5bd | MISSING_IN_BO -> Fix booking (MISSING_IN_BO) and re-instruct before today's cut-off
+- FO-2026000234 | Silverline Clearing | TATA CONSULTANCY SERVICES | USD 231,278 | age 5bd | CPTY_MISMATCH -> Fix booking (CPTY_MISMATCH) and re-instruct before today's cut-off
+- FO-2026000274 | Northbridge Securities | BUND 2.60% 15AUG2034 (SIM) | USD 1,876,511 | age 3bd | QTY_MISMATCH -> Fix booking (QTY_MISMATCH) and re-instruct before today's cut-off | CSDR est. USD 56.30 to PAY
+- FO-2026000258 | Northbridge Securities | SAP SE | USD 337,095 | age 3bd | MISSING_IN_BO -> Fix booking (MISSING_IN_BO) and re-instruct before today's cut-off | CSDR est. USD 101.13 to PAY
+- FO-2026000370 | Crescent Global Markets | MICROSOFT CORP | USD 1,087,425 | age 2bd | QTY_MISMATCH -> Fix booking (QTY_MISMATCH) and re-instruct before today's cut-off
+- FO-2026000324 | Atlas Capital Markets | NORTHWIND CAP 5.00% 2031 (SIM) | USD 1,890,701 | age 1bd | PRICE_MISMATCH -> Fix booking (PRICE_MISMATCH) and re-instruct before today's cut-off | CSDR est. USD 37.81 to PAY
+- FO-2026000315 | Crescent Global Markets | HSBC HOLDINGS PLC | USD 382,131 | age 2bd | PRICE_MISMATCH -> Fix booking (PRICE_MISMATCH) and re-instruct before today's cut-off
+- FO-2026000331 | Northbridge Securities | SAP SE | USD 26,141 | age 1bd | CPTY_MISMATCH -> Fix booking (CPTY_MISMATCH) and re-instruct before today's cut-off | CSDR est. USD 2.61 to PAY
+- FO-2026000443 | Meridian Prime Brokerage | APPLE INC | USD 1,338,713 | age 0bd | PRICE_MISMATCH -> Fix booking (PRICE_MISMATCH) and re-instruct before today's cut-off
+- FO-2026000392 | Northbridge Securities | HSBC HOLDINGS PLC | USD 438,461 | age 0bd | MISSING_IN_BO -> Fix booking (MISSING_IN_BO) and re-instruct before today's cut-off
+
+Thanks,
+Settlements Operations

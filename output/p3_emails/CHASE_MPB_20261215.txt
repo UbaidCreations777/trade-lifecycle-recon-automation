@@ -1,0 +1,17 @@
+To: Meridian Prime Brokerage - Settlements desk
+From: Settlements Operations
+Subject: [ACTION] 2 failing trade(s) - please confirm status / ETA - 15-Dec-2026
+
+Hi team,
+
+The trades below have passed their intended settlement date and remain unsettled.
+Please confirm your instruction status, the reason for the fail and an expected settlement date.
+
+Our ref        Side  ISIN                Quantity  Ccy             Amount  ISD         Age  Reason
+FO-2026000347  BUY   FR0000120271           3,400  EUR         190,396.89  2026-12-14    1  DQUA QTY_MISMATCH
+FO-2026000343  BUY   FR0000120271           2,450  EUR         135,838.07  2026-12-14    1  CMIS SIDE_MISMATCH
+
+Trades in EU markets accrue CSDR cash penalties daily - your prompt reply is appreciated.
+
+Kind regards,
+Settlements Operations

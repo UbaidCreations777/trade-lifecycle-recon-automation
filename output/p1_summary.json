@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-12-15",
+  "legs": [
+    {
+      "leg": "FO_BO",
+      "left": "Front Office blotter",
+      "right": "Back Office settlement system",
+      "left_records": 500,
+      "right_records": 500,
+      "matched_exact_ref": 494,
+      "matched_composite_key": 0,
+      "clean_matches": 475,
+      "matched_with_breaks": 19,
+      "missing_on_right": 6,
+      "missing_on_left": 3,
+      "duplicates": 3,
+      "clean_match_rate_pct": 95.0
+    },
+    {
+      "leg": "FO_CUST",
+      "left": "Front Office blotter",
+      "right": "Broker / custodian confirmations",
+      "left_records": 500,
+      "right_records": 496,
+      "matched_exact_ref": 474,
+      "matched_composite_key": 20,
+      "clean_matches": 481,
+      "matched_with_breaks": 13,
+      "missing_on_right": 6,
+      "missing_on_left": 2,
+      "duplicates": 0,
+      "clean_match_rate_pct": 96.2
+    }
+  ],
+  "open_breaks": 52,
+  "high": 36,
+  "usd_exposure": 59064412.36,
+  "by_type": {
+    "AMOUNT_MISMATCH": 4,
+    "CPTY_MISMATCH": 3,
+    "DUPLICATE": 3,
+    "ISIN_MISMATCH": 2,
+    "MISSING_AT_CUSTODIAN": 6,
+    "MISSING_IN_BO": 6,
+    "MISSING_IN_FO": 3,
+    "PRICE_MISMATCH": 5,
+    "QTY_MISMATCH": 9,
+    "SETTLE_DATE_MISMATCH": 7,
+    "SIDE_MISMATCH": 2,
+    "UNMATCHED_AT_CUSTODIAN": 2
+  },
+  "dq_issues": 24,
+  "self_test": {
+    "planted": 52,
+    "detected": 52,
+    "true_positives": 52,
+    "precision_pct": 100.0,
+    "recall_pct": 100.0
+  },
+  "sql_crosscheck": "PASS"
+}

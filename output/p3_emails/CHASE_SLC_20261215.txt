@@ -1,0 +1,17 @@
+To: Silverline Clearing - Settlements desk
+From: Settlements Operations
+Subject: [ACTION] 2 failing trade(s) - please confirm status / ETA - 15-Dec-2026
+
+Hi team,
+
+The trades below have passed their intended settlement date and remain unsettled.
+Please confirm your instruction status, the reason for the fail and an expected settlement date.
+
+Our ref        Side  ISIN                Quantity  Ccy             Amount  ISD         Age  Reason
+FO-2026000179  BUY   DE0007164600           3,600  EUR         872,805.46  2026-12-08    5  CMIS SIDE_MISMATCH
+FO-2026000425  BUY   INE002A01018           4,300  INR       5,606,928.08  2026-12-15    0  CMIS MISSING_AT_CUSTODIAN
+
+Trades in EU markets accrue CSDR cash penalties daily - your prompt reply is appreciated.
+
+Kind regards,
+Settlements Operations

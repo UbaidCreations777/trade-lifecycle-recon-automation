@@ -1,0 +1,16 @@
+To: Harbor Point Bank - Settlements desk
+From: Settlements Operations
+Subject: [ACTION] 1 failing trade(s) - please confirm status / ETA - 15-Dec-2026
+
+Hi team,
+
+The trades below have passed their intended settlement date and remain unsettled.
+Please confirm your instruction status, the reason for the fail and an expected settlement date.
+
+Our ref        Side  ISIN                Quantity  Ccy             Amount  ISD         Age  Reason
+FO-2026000446  BUY   US0231351067           6,100  USD       1,295,842.30  2026-12-15    0  CMIS MISSING_AT_CUSTODIAN
+
+Trades in EU markets accrue CSDR cash penalties daily - your prompt reply is appreciated.
+
+Kind regards,
+Settlements Operations
